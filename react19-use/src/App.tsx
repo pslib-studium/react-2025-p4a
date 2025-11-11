@@ -1,8 +1,8 @@
 import './App.css'
-import {Suspense} from "react"
+import {Suspense, useState} from "react"
 import TestFetch from './components/TestFetch'
 import { ErrorBoundary } from "react-error-boundary"
-import CocktailsList from './components/CocktailList'
+import CocktailsList, {type CocktailsApiResponse} from './components/CocktailList'
 
 function App() {
   const [searchTerm, setSearchTerm] = useState('');
