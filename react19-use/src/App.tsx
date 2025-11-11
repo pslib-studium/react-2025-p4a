@@ -1,11 +1,19 @@
 import './App.css'
+import {Suspense} from "react"
 import TestFetch from './components/TestFetch'
+import {ErrorBoundary} from "react-error-boundary"
+import CocktailsList from './components/CocktailList'
 
 function App() {
 
   return (
     <>
-      <TestFetch />
+      {/*<TestFetch />*/}
+      <ErrorBoundary>
+        <Suspense>
+          <CocktailsList />
+        </Suspense>
+      </ErrorBoundary>
     </>
   )
 }
